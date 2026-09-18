@@ -32,6 +32,7 @@ This project runs on Mark Shust's Docker environment. All commands MUST run thro
   - For dependencies, favor constructor injection, use type hints
   - Handle exceptions properly, never suppress or swallow them
   - Use PHP 8.1+ features where possible
+  - Code must be compatible with PHP 8.3 and 8.4; do not use syntax or functions deprecated/removed in either version
   - Always use constructor property promotion
   - Always declare parameter types and return types in methods
   - Don't add return types to functions that need to abide by an interface (models, resource models, collections, etc.)

@@ -13,6 +13,7 @@ This is a Magento 2 composer module repository.
   - For dependencies, favor constructor injection, use type hints
   - Handle exceptions properly, never suppress or swallow them
   - Use PHP 8.1+ features where possible
+  - Code must be compatible with PHP 8.3 and 8.4; do not use syntax or functions deprecated/removed in either version
   - Always use constructor property promotion
   - Always declare parameter types and return types in methods
   - Don't add return types to functions that need to abide by an interface (models, resource models, collections, etc.)
@@ -23,7 +24,6 @@ This is a Magento 2 composer module repository.
   - Add @throws tags to docblocks for exceptions, where appropriate
   - Don't use trailing commas for all arrays and method arguments
   - Import all classes with use statements rather than using FQCNs
-  - Do not add copyright headers, but add line break and declare(strict_types=1) to top of each PHP class
   - Don't nest arrays on single line, always use multi-line format for readability
   - Always add extra line breaks between conditions and before return statements, unless only statement in block
   - Always add an extra line break after parent::__construct calls
@@ -58,7 +58,7 @@ This is a Magento 2 composer module repository.
    - Before releasing a new version, increment the version in `composer.json` and update the schema (if needed) via `db_schema.xml`.
 
 ## 🤖 Agent Orchestration
-This project uses specialized sub-agents organized into specialized categories. Before starting a task, read the corresponding agent file in `.claude-agents/magento-agents` to align with specific best practices:
+This project uses specialized sub-agents organized into specialized categories. Before starting a task, read the corresponding agent file in `~/.claude/agents/magento-agents` to align with specific best practices:
 
 ### Agent Categories
 1. **01-core-development/** - Core Magento development experts
@@ -142,4 +142,4 @@ When working with these agents, they should be familiar with:
 Each agent is designed to be highly specialized in their domain while maintaining awareness of Magento 2 best practices. The `code-reviewer` agent should be used proactively to ensure code quality across all development activities.
 
 ## Repository Layout
-`.claude-agents/magento-agents/` is a symlink to your central agent repository (~/.claude/agents/). Do not modify files in `.claude-agents/magento-agents/` directly; suggest changes to the central repo instead.
+Do not modify files in `~/.claude/agents/magento-agents/` directly; suggest changes to the central repo instead.

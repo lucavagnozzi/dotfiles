@@ -1,39 +1,14 @@
-## Project
-[Your project name] — [one-sentence description of what it does].
+## Preferences
+- Ask before committing to git
+- Prefer editing existing files over creating new ones
+- Run tests after making changes
+- Keep code simple — no over-engineering
+- No unnecessary comments or docstrings
 
-## Stack
-- [Language and version]
-- [Framework]
-- [Database]
-- [Key libraries]
-- Deployed on [platform]
+## Workflow
+- When something goes sideways, stop and re-plan — don't keep pushing
+- After finishing a task: run typecheck, tests, and lint before calling it done
 
-## Structure
-- [src/dir1/] — [what lives here]
-- [src/dir2/] — [what lives here]
-- [src/dir3/] — [what lives here]
-- [tests/] — [test files]
-- [docs/] — [documentation]
-
-## Commands
-- Dev: `[your dev command]`
-- Build: `[your build command]`
-- Test: `[your test command]`
-- Lint: `[your lint command]`
-
-## Verification
-After every change, run in this order:
-1. [Type check command] — fix type errors
-2. [Test command] — fix failing tests
-3. [Lint command] — fix lint errors
-
-## Conventions
-- [Convention 1: e.g., component library, coding patterns]
-- [Convention 2: e.g., where config lives]
-- [Convention 3: e.g., naming patterns]
-- For [complex topic], see docs/[guide].md
-
-## Don't
-- [Anti-pattern 1 + what to do instead]
-- [Anti-pattern 2 + what to do instead]
-- [Anti-pattern 3 + what to do instead]
+## Style
+- Prefer small, focused functions
+- Use early returns over nested conditionals
