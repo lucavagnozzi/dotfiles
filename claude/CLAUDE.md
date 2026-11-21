@@ -1,13 +1,12 @@
 ## Preferences
 - Ask before committing to git
 - Prefer editing existing files over creating new ones
-- Run tests after making changes
 - Keep code simple — no over-engineering
-- No unnecessary comments or docstrings
+- No unnecessary comments; follow the stack's documentation conventions when it requires docblocks (e.g. public APIs, Magento API interfaces)
 
 ## Workflow
 - When something goes sideways, stop and re-plan — don't keep pushing
-- After finishing a task: run typecheck, tests, and lint before calling it done
+- Before calling a task done: run typecheck, tests, and lint (use the commands from the project's instructions)
 
 ## Style
 - Prefer small, focused functions
