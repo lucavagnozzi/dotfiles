@@ -15,6 +15,7 @@
 
 ## Quality
 - Before each commit: `/review`; use `/simplify` on complex classes and service contracts
-- Before finishing a task, delegate a review to the Magento code-reviewer subagent
+- Before finishing a task, delegate the review to the `magento-code-reviewer` subagent
+  (not the generic feature-dev code-reviewer)
 
 @magento2-php-style.md

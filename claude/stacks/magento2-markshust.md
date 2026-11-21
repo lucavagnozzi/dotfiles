@@ -23,7 +23,8 @@ Magento lives in `src/` (the container's `/var/www/html`); paths such as `app/co
 - New module: `registration.php` + `etc/module.xml`, then `bin/magento setup:upgrade`
 
 ## Review
-- Before finishing a task, delegate a review to the Magento code-reviewer subagent
+- Before finishing a task, delegate the review to the `magento-code-reviewer` subagent
+  (not the generic feature-dev code-reviewer)
 
 @magento2-php-style.md
 
