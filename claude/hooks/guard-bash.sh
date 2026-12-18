@@ -24,7 +24,7 @@ grep -qE 'git[[:space:]]+reset[[:space:]].*--hard' <<<"$CMD" && block "git reset
 grep -qE 'git[[:space:]]+clean[[:space:]]+-[a-zA-Z]*f' <<<"$CMD" && block "git clean -f"
 
 # Infrastructure
-grep -qE 'terraform[[:space:]]+(apply|destroy)' <<<"$CMD" && block "terraform apply/destroy"
+grep -qE 'terraform[[:space:]]+destroy' <<<"$CMD" && block "terraform destroy"
 grep -qE 'kubectl[[:space:]](.*[[:space:]])?(delete|drain)([[:space:]]|$)' <<<"$CMD" && block "kubectl delete/drain"
 grep -qE 'helm[[:space:]]+(uninstall|delete)' <<<"$CMD" && block "helm uninstall"
 grep -qE 'docker[[:space:]]+(system|volume)[[:space:]]+prune' <<<"$CMD" && block "docker prune"
